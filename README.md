@@ -25,3 +25,66 @@ Terminal-based AI coding assistant for Python, built on **Qwen2.5-Coder-0.5B-Ins
 
 ```bash
 pip install -r requirements.txt
+
+The base model Qwen/Qwen2.5-Coder-0.5B-Instruct is downloaded automatically on first run. You can also set a local path via the BASE_MODEL environment variable.
+Run
+Option 1: Python
+bash
+
+python chat.py
+
+Option 2: AVX.bat
+
+Place AVX.bat in a folder that is in your PATH (e.g., C:\Windows), then in CMD run:
+cmd
+
+AVX
+
+Option 3: Limit tokens
+bash
+
+python chat.py 512
+
+(512 = maximum tokens in the response)
+Terminal Usage
+
+After launch, you will see a blue pixel cat and the AVX CODE banner. Enter a Python question and press Enter.
+File Commands (only D:\Desktop)
+Command	Description
+/ls	List files on the desktop
+/read <path>	Read a file
+/create <path> <text>	Create or overwrite a file
+/mkdir <path>	Create a directory
+
+Or use a phrase: создай файл D:\Desktop\test.txt с текстом Привет мир
+Exit
+
+Type exit or press Ctrl+C.
+Model
+
+    Base: Qwen/Qwen2.5-Coder-0.5B-Instruct
+
+    Adapter: LoRA, rank 8, alpha 16
+
+    Training: Python code (instruction → code) with replay of earlier examples
+
+    Task: Python code generation
+
+Limitations
+
+    0.5B model — small. Good for simple Python questions, may make mistakes on complex tasks.
+
+    Terminal version runs on CPU (no discrete GPU required).
+
+    File commands work only inside D:\Desktop.
+
+Links
+
+    Web version (Hugging Face Space): https://huggingface.co/spaces/Xhom206/AVX-CODE
+
+    GitHub repository (web version): https://github.com/Xhom206/AVX-CODE
+
+License
+
+MIT
+text
