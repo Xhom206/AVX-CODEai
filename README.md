@@ -1,6 +1,6 @@
 # AVX CODE — Terminal Edition
 
-Terminal-based AI coding assistant for Python, built on **Qwen2.5-Coder-0.5B-Instruct + LoRA**. Runs locally in the command line with a pixel blue cat and `AVX CODE` banner.
+Terminal-based AI coding assistant for Python, built on **Qwen2.5-Coder-0.5B-Instruct + LoRA**. Runs locally in the command line with a pixel cat and `AVX CODE` banner.
 
 **🌐 Web version (no installation):** https://huggingface.co/spaces/Xhom206/AVX-CODE
 
