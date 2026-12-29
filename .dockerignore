@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.log
+*.err
+*.out
+*.pid
+model/
+lora_out_v2/
+lora_out_v3/
+train*.py
+make_dataset*.py
